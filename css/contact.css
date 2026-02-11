@@ -1,0 +1,84 @@
+/* CONTACT PAGE */
+
+/* CONTAINER */
+.contact .container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* HEADINGS */
+.contact h2 {
+  font-size: 32px;
+  color: #0a2540;
+  margin-bottom: 12px;
+}
+
+.contact p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* FORM */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #0a2540;
+  outline: none;
+}
+
+.contact button {
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #0a2540;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background-color: #1a3a70;
+}
+
+/* ANIMATION */
+.animate {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+  .contact h2 {
+    font-size: 26px;
+  }
+  .contact p {
+    font-size: 15px;
+  }
+}

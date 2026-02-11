@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Pickup | Krawn Laundry</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">Krawn<span>Laundry</span></div>
+   <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html" class="active">Book Pickup</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<!-- BOOKING FORM SECTION -->
+<section class="booking animate show">
+  <div class="container">
+    <h2>Request Laundry Pickup</h2>
+    <p>Fill out the form below, and we’ll take care of the rest.</p>
+
+    <form id="bookingForm">
+      <!-- Name & Phone -->
+      <div class="row">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+      </div>
+
+      <!-- Address & Area -->
+      <div class="row">
+        <input type="text" id="address" placeholder="Pickup Address" required>
+        <select id="area" required>
+          <option value="">Select Area</option>
+          <option value="mainland">Mainland</option>
+          <option value="island">Island</option>
+        </select>
+      </div>
+
+      <!-- Date & Time -->
+      <div class="row">
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+      </div>
+
+      <!-- Service & Delivery Option -->
+      <div class="row">
+        <select id="service" required>
+          <option value="">Select Service</option>
+          <option value="wash">Wash & Fold</option>
+          <option value="dry">Dry Cleaning</option>
+          <option value="iron">Ironing</option>
+        </select>
+
+        <select id="delivery">
+          <option value="pickup">Pickup Only</option>
+          <option value="pickup_delivery">Pickup & Delivery</option>
+        </select>
+      </div>
+
+      <!-- Quantity & Price -->
+      <div class="row">
+        <input type="number" id="quantity" placeholder="Number of Clothes" min="1" value="1" required>
+        <div class="price-box">
+          <strong>Total Price: ₦<span id="total">0</span></strong>
+        </div>
+      </div>
+
+      <!-- Additional Notes -->
+      <textarea id="note" placeholder="Additional Notes (optional)"></textarea>
+
+      <button type="submit" class="btn primary">Send Booking to WhatsApp</button>
+      <div id="confirmation" class="confirmation"></div>
+    </form>
+
+    <!-- Trust Signals -->
+    <div class="booking-trust">
+      <p>✔ Safe fabric care</p>
+      <p>✔ Fast turnaround</p>
+      <p>✔ Trusted by 100+ customers</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Krawn Laundry
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

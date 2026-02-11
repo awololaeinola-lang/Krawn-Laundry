@@ -1,0 +1,92 @@
+.booking {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.booking h2 {
+  font-size: 32px;
+  color: #0a2540;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.booking p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.booking form .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+  flex: 1 1 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.booking textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+.booking .btn.primary {
+  display: inline-block;
+  width: 100%;
+  background: #0a2540;
+  color: #fff;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking .btn.primary:hover {
+  background: #1a3a70;
+}
+
+.booking .price-box {
+  padding: 12px;
+  background: #f2f2f2;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1;
+}
+
+.booking-trust {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #0a2540;
+  font-weight: 600;
+}
+
+.confirmation {
+  margin-top: 15px;
+  color: green;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .booking form .row {
+    flex-direction: column;
+  }
+}

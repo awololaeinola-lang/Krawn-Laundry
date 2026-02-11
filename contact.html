@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact | Krawn Laundry</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">Krawn<span>Laundry</span></div>
+   <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<!-- CONTACT SECTION -->
+<section class="contact animate show">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>Have questions or requests? Send us a message and we’ll get back to you promptly.</p>
+    <form id="contactForm">
+      <input type="text" id="cname" placeholder="Full Name" required>
+      <input type="tel" id="cphone" placeholder="Phone Number" required>
+      <textarea id="cmessage" placeholder="Your Message" rows="5"></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Krawn Laundry
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+  // Optional: WhatsApp send for contact form
+  document.getElementById("contactForm")?.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const msg = `
+Contact Request:
+Name: ${document.getElementById("cname").value}
+Phone: ${document.getElementById("cphone").value}
+Message: ${document.getElementById("cmessage").value}
+    `;
+    const phoneNumber = "2349069190561"; // Business WhatsApp number
+    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(msg)}`;
+    window.open(url, "_blank");
+  });
+</script>
+
+</body>
+</html>
